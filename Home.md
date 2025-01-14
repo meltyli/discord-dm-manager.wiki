@@ -22,7 +22,7 @@ Working as of 14/01/2025.
     AUTHORIZATION_TOKEN=your_discord_authorization_token
     USER_DISCORD_ID=your_discord_id
     DATA_PACKAGE_FOLDER=/path/to/your/messages/folder
-    OUTPUT_PATH=/path/to/your/output/folder
+    EXPORT_PATH=/path/to/your/export/folder
     DCE_PATH=/path/to/your/DiscordChatExporter
 
     ```
