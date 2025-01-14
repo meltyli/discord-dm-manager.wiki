@@ -24,10 +24,11 @@ Working as of 14/01/2025.
     MY_DISCORD_ID=your_discord_id
     ```
 
-2. **Change directory**:
+2. **Get Node.js and change directory**:
+   - Ensure Node.js is installed. You can download Node.js using this link: https://nodejs.org/
    - Run this command to change the current directory in your terminal:
     ```bash
-    cd "/insert/path/to/discord-dm-manager"
+    cd "/insert/path/to/discord-dm-manager/src"
     ```
 
 3. **Install package dependencies**:
@@ -39,6 +40,5 @@ Working as of 14/01/2025.
 4. **Run the script**:
    - Run the script in your terminal using `node`:
     ```bash
-    cd /src
     node discord-dm-manager.js
     ```
