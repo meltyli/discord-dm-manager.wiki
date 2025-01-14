@@ -20,8 +20,11 @@ Working as of 14/01/2025.
 
     ```dotenv
     AUTHORIZATION_TOKEN=your_discord_authorization_token
+    USER_DISCORD_ID=your_discord_id
     DATA_PACKAGE_FOLDER=/path/to/your/messages/folder
-    MY_DISCORD_ID=your_discord_id
+    OUTPUT_PATH=/path/to/your/output/folder
+    DCE_PATH=/path/to/your/DiscordChatExporter
+
     ```
 
 2. **Get Node.js and change directory**:
