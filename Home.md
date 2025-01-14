@@ -7,28 +7,38 @@ You need 3 simple things.
 2) Your authorization token (which you can get from devtools and inspecting a single request made to discord when you are logged in. Look for the header named "authorization".
 3) Your own discordID,which you can get by right clicking your name on discord and clicking "Copy ID". If you don't see the "Copy ID" option: enable "Developer Mode" on discord.
 
-### Create an environment file (`.env`)
+### How do I use this script?
 
-Create a file named `.env` in the same directory as the script and add the following content:
+Follow these instructions to use this script after extracting the files.
 
-```dotenv
-AUTHORIZATION_TOKEN=your_discord_authorization_token
-DATA_PACKAGE_FOLDER=/path/to/your/messages/folder
-MY_DISCORD_ID=your_discord_id
-```
+Working as of 14/01/2025.
 
 1. **Create the `.env` File**:
-   - In your project's root directory, create a new file named `.env`.
-   - Copy the template above into this file.
+   - In the `src` directory, create a new file named `.env`.
+   - Copy the template below into this file.
    - Replace `your_discord_authorization_token`, `/path/to/your/messages/folder`, and `your_discord_id` with your actual values.
 
-2. **Install `dotenv`**:
-   - Run the following command in your terminal to install the `dotenv` package:
-    ```bash
-    npm install dotenv
+    ```dotenv
+    AUTHORIZATION_TOKEN=your_discord_authorization_token
+    DATA_PACKAGE_FOLDER=/path/to/your/messages/folder
+    MY_DISCORD_ID=your_discord_id
     ```
-3. **Run the script**:
+
+2. **Change directory**:
+   - Run this command to change the current directory in your terminal:
+    ```bash
+    cd "/insert/path/to/discord-dm-manager"
+    ```
+
+3. **Install package dependencies**:
+    - Run this command to install `axiom` and `dotenv` packages using the `package.json` file.
+    ```bash
+    npm install
+    ```
+
+4. **Run the script**:
    - Run the script in your terminal using `node`:
     ```bash
+    cd /src
     node discord-dm-manager.js
     ```
