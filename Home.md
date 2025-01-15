@@ -11,7 +11,7 @@ You need 3 simple things.
 
 Follow these instructions to use this script after extracting the files.
 
-Working as of 14/01/2025.
+Working as of 15/01/2025.
 
 1. **Get Node.js and change directory**:
    - Ensure Node.js is installed. You can download Node.js using this link: https://nodejs.org/
