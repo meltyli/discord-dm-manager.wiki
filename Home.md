@@ -1,7 +1,5 @@
 ### Welcome to the discord-dm-manager wiki!
 
-# BEWARE! This script will close all DMs (excluding group chats). If a user is deleted, there is no known way of getting this DM back. If you know how, please let me know.
-
 This script will automatically reopen ALL of your discord DM's (excluding ones with deleted users) in batches. You may use this in tandem with Discord Chat Exporter as when exporting DMs, it only can access all currently opened messages.
 
 ### How do I use this script?
@@ -29,9 +27,6 @@ Working as of 15/01/2025.
     node discord-dm-manager.js
     ```
 
-### How do I find these tokens and IDs?
+# BEWARE
 
-You need 3 simple things.
-1) Your discord data package: https://support.discordapp.com/hc/en-us/articles/360004957991-Your-Discord-Data-Package.
-2) Your authorization token (which you can get from devtools and inspecting a single request made to discord when you are logged in. Look for the header named "authorization".
-3) Your own discordID,which you can get by right clicking your name on discord and clicking "Copy ID". If you don't see the "Copy ID" option: enable "Developer Mode" on discord.
+This script will close all DMs (excluding group chats). If a user is deleted, there is no known way of getting this DM back. If you know how, please let me know.
