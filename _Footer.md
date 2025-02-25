@@ -1,0 +1,1 @@
+FYI: Discord regularly updates their support pages and sometimes their links are broken. If this information becomes obsolete or outdated, just search for "How to download Discord data package" in a search engine.
