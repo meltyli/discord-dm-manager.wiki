@@ -26,7 +26,3 @@ Working as of 15/01/2025.
     ```bash
     node discord-dm-manager.js
     ```
-
-# BEWARE
-
-This script will close all DMs (excluding group chats). If a user is deleted, there is no known way of getting this DM back. If you know how, please let me know.
