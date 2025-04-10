@@ -1,6 +1,6 @@
-# Walkthrough explanation of the steps that are taken
+# A walkthrough/explanation of the steps that are taken
 
-|         | 1   | 2   | 3   | 4   | 5   | 6   | 7   |
+| State:  | 1   | 2   | 3   | 4   | 5   | 6   | 7   |
 |---------|-----|-----|-----|-----|-----|-----|-----|
 | user1   | ✅  | 💾  | ❌  | ✅  | ❌  | ❌  | ✅  |
 | user2   | ✅  | 💾  | ❌  | ✅  | ❌  | ❌  | ✅  |
@@ -16,7 +16,7 @@ Legend:
     ❌ = Closed
     ⚪ = Nothing
 
-In each frame above (the numbered columns), a state is represented. Each successive frame is the change/action that is taken on each user that can be found in your Discord DM list. Between the batches of opening and closing messages, you would want to run discord chat exporter (ideally I get around to automate running that tool, too).
+Reading from left column to right. In each state or frame above (the numbered columns), a state is represented. Each successive frame is the change/action that is taken on each user that can be found in your Discord DM list. Between the batches of opening and closing messages, you would want to run discord chat exporter (ideally I get around to automate running that tool, too).
 
 1. It starts out with a number of user PMs open or closed.
 2. Save the current state of opened chats in case the user wants to revert.
