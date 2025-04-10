@@ -26,3 +26,9 @@ Working as of 15/01/2025.
     ```bash
     node discord-dm-manager.js
     ```
+
+---
+
+Instructions on getting your data can be found here: [Assembling your data](https://github.com/meltyli/discord-dm-manager/wiki/Assembling-your-data)
+
+Visit this page if you want to learn more about the tool: [Explanation](https://github.com/meltyli/discord-dm-manager/wiki/Explanation)
