@@ -1,18 +1,18 @@
 ### Welcome to the discord-dm-manager wiki!
 
-This script will automatically reopen ALL of your discord DM's (excluding ones with deleted users) in batches. You may use this in tandem with Discord Chat Exporter as when exporting DMs, it only can access all currently opened messages.
+This script will automatically reopen ALL of your discord DM's in batches. Each batch will run an instance of Discord Chat Exporter (DCE) per channel as it only can access currently opened messages.
 
 ### How do I use this script?
 
 Follow these instructions to use this script after extracting the files.
 
-Working as of 15/01/2025.
+Working as of 2026/01/01.
 
 1. **Get Node.js and change directory**:
    - Ensure Node.js is installed. You can download Node.js using this link: https://nodejs.org/
    - Run this command to change the current directory in your terminal:
     ```bash
-    cd "/insert/path/to/discord-dm-manager/src"
+    cd "/insert/path/to/discord-dm-manager"
     ```
 
 2. **Install package dependencies**:
@@ -24,7 +24,7 @@ Working as of 15/01/2025.
 3. **Run the script**:
    - Run the script in your terminal using `node` and follow prompts:
     ```bash
-    node discord-dm-manager.js
+    npm start
     ```
 
 ---
