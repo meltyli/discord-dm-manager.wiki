@@ -1,0 +1,15 @@
+- [x] add env file for better security
+- [ ] add choosing a script file for using with Discord Chat Exporter(?)
+- [x] since punycode is discontinued, it should be replaced with something current
+- [x] update wiki to be in line with current features
+- [x] add error checking when .env file does not exist or is broken
+- [ ] add deleted user checker to skip if user is deleted
+- [x] when closing DM, save channel information / update id-history.json
+- [x] only open a safe number of messages each batch (`max limit (~150)` - `buffer (10)` - `open group chats`)
+- [x] optimise the menu layout and formatting
+- [ ] Automatic archival workflow (export → close → mark as archived)
+- [ ] Multi-user support (manage multiple Discord accounts)
+- [x] move config defaults from `config.js` to `config-defaults.js`
+- [ ] add package inspection tools (e.g., group_dm count, dm count)
+- [ ] add auto update (download latest release, extract and replace src files)
+- [ ] update to API v10
