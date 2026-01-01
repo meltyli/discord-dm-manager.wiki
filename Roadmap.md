@@ -1,3 +1,4 @@
+- [ ] add in some kind of status indicator when there is a pause due to rate limiting
 - [x] add env file for better security
 - [ ] add choosing a script file for using with Discord Chat Exporter(?)
 - [x] since punycode is discontinued, it should be replaced with something current
